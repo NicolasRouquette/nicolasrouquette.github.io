@@ -4,16 +4,16 @@
  "profile_url": "https://github.com/NicolasRouquette",
  "kind": "github",
  "pr_label": "pull requests",
- "scope_note": "Public contributions only (6,367 further contributions are in private repositories)",
- "generated": "2026-11-23",
+ "scope_note": "Public contributions only (6,489 further contributions are in private repositories)",
+ "generated": "2026-11-30",
  "login": "NicolasRouquette",
  "since": 2012,
  "totals": {
-  "commits": 11229,
-  "prs": 406,
-  "reviews": 344,
-  "issues": 880,
-  "restricted": 6367
+  "commits": 11319,
+  "prs": 415,
+  "reviews": 379,
+  "issues": 884,
+  "restricted": 6489
  },
  "years": {
   "2012": {
@@ -101,21 +101,21 @@
    "issues": 10
   },
   "2026": {
-   "commits": 5324,
-   "prs": 56,
-   "reviews": 322,
-   "issues": 25
+   "commits": 5414,
+   "prs": 65,
+   "reviews": 357,
+   "issues": 29
   }
  },
  "orgs": [
   {
    "owner": "nasa-jpl",
    "repos": 5,
-   "commits": 4499,
-   "prs": 7,
-   "reviews": 216,
+   "commits": 4520,
+   "prs": 9,
+   "reviews": 246,
    "issues": 5,
-   "total": 4727
+   "total": 4780
   },
   {
    "owner": "JPL-IMCE",
@@ -138,11 +138,11 @@
   {
    "owner": "Open-MBEE",
    "repos": 9,
-   "commits": 546,
+   "commits": 615,
    "prs": 0,
-   "reviews": 106,
-   "issues": 1,
-   "total": 653
+   "reviews": 111,
+   "issues": 4,
+   "total": 730
   },
   {
    "owner": "NicolasRouquette",
@@ -175,10 +175,10 @@
    "owner": "lean-dojo",
    "repos": 1,
    "commits": 11,
-   "prs": 26,
+   "prs": 33,
    "reviews": 0,
    "issues": 1,
-   "total": 38
+   "total": 45
   },
   {
    "owner": "leanprover",
@@ -352,19 +352,19 @@
    "total": 6
   },
   {
-   "owner": "scalacenter",
-   "repos": 1,
-   "commits": 2,
-   "prs": 1,
-   "reviews": 0,
-   "issues": 2,
-   "total": 5
-  },
-  {
    "owner": "fgdorais",
    "repos": 2,
    "commits": 0,
    "prs": 3,
+   "reviews": 0,
+   "issues": 3,
+   "total": 6
+  },
+  {
+   "owner": "scalacenter",
+   "repos": 1,
+   "commits": 2,
+   "prs": 1,
    "reviews": 0,
    "issues": 2,
    "total": 5
@@ -1044,17 +1044,17 @@
    "description": "A YAML 1.2.2 parser in Lean 4 with the goal of **verified correctness**",
    "fork": false,
    "archived": false,
-   "stars": 13,
+   "stars": 15,
    "language": "Lean",
    "language_color": null,
    "commits": 3719,
-   "prs": 3,
-   "reviews": 181,
+   "prs": 4,
+   "reviews": 203,
    "issues": 3,
    "years": [
     2026
    ],
-   "total": 3906
+   "total": 3929
   },
   {
    "repo": "JPL-IMCE/gov.nasa.jpl.imce.oml",
@@ -1085,17 +1085,17 @@
    "description": "A Lean 4 formalization of Ren\u00e9 Dybk\u00e6r's An Ontology on Property for Physical, Chemical, and Biological Systems (2009)",
    "fork": false,
    "archived": false,
-   "stars": 12,
+   "stars": 14,
    "language": "Lean",
    "language_color": null,
-   "commits": 775,
-   "prs": 1,
-   "reviews": 35,
+   "commits": 796,
+   "prs": 2,
+   "reviews": 43,
    "issues": 0,
    "years": [
     2026
    ],
-   "total": 811
+   "total": 841
   },
   {
    "repo": "Open-MBEE/OpenSysML",
@@ -1104,17 +1104,17 @@
    "description": "Open Source SysML v2 Implementation in Go",
    "fork": false,
    "archived": false,
-   "stars": 66,
+   "stars": 69,
    "language": "Go",
    "language_color": "#00ADD8",
-   "commits": 505,
+   "commits": 574,
    "prs": 0,
-   "reviews": 87,
-   "issues": 1,
+   "reviews": 92,
+   "issues": 4,
    "years": [
     2026
    ],
-   "total": 593
+   "total": 670
   },
   {
    "repo": "JPL-IMCE/gov.nasa.jpl.omf.scala.binding.owlapi",
@@ -1674,7 +1674,7 @@
    "description": "A set of vocabularies about metrology",
    "fork": false,
    "archived": false,
-   "stars": 0,
+   "stars": 1,
    "language": null,
    "language_color": null,
    "commits": 64,
@@ -1756,7 +1756,7 @@
    "description": "A package for compositional system analysis and design",
    "fork": false,
    "archived": false,
-   "stars": 38,
+   "stars": 40,
    "language": "Python",
    "language_color": "#3572A5",
    "commits": 18,
@@ -1836,17 +1836,17 @@
    "description": " TorchLean is the first unified Lean 4 framework for neural-network specification, execution, and verification. ",
    "fork": false,
    "archived": false,
-   "stars": 215,
+   "stars": 223,
    "language": "Lean",
    "language_color": null,
    "commits": 11,
-   "prs": 26,
+   "prs": 33,
    "reviews": 0,
    "issues": 1,
    "years": [
     2026
    ],
-   "total": 38
+   "total": 45
   },
   {
    "repo": "opencaesar/oml",
@@ -2277,7 +2277,7 @@
    "description": "A project to digitalise results from physics into Lean.",
    "fork": false,
    "archived": false,
-   "stars": 871,
+   "stars": 908,
    "language": "Lean",
    "language_color": null,
    "commits": 6,
@@ -2336,7 +2336,7 @@
    "description": "Document Generator for Lean 4",
    "fork": false,
    "archived": false,
-   "stars": 176,
+   "stars": 179,
    "language": "Lean",
    "language_color": null,
    "commits": 4,
@@ -2356,7 +2356,7 @@
    "description": "Community Repository for SysML v2 Extensions for OpenSysML",
    "fork": false,
    "archived": false,
-   "stars": 2,
+   "stars": 3,
    "language": "Shell",
    "language_color": "#89e051",
    "commits": 12,
@@ -2491,7 +2491,7 @@
    "description": "Lean 4 programming language and theorem prover",
    "fork": false,
    "archived": false,
-   "stars": 10244,
+   "stars": 10540,
    "language": "Lean",
    "language_color": null,
    "commits": 2,
@@ -2531,7 +2531,7 @@
    "description": ":bike: A preprocessor for anyone writing specifications that converts source files into actual specs.",
    "fork": false,
    "archived": false,
-   "stars": 1338,
+   "stars": 1343,
    "language": "HTML",
    "language_color": "#e34c26",
    "commits": 5,
@@ -2551,7 +2551,7 @@
    "description": "A sbt plugin for publishing Scala/Java projects to the Maven central.",
    "fork": false,
    "archived": false,
-   "stars": 341,
+   "stars": 340,
    "language": "Scala",
    "language_color": "#c22d40",
    "commits": 6,
@@ -2591,7 +2591,7 @@
    "description": "OWL API main repository",
    "fork": false,
    "archived": false,
-   "stars": 947,
+   "stars": 948,
    "language": "Java",
    "language_color": "#b07219",
    "commits": 3,
@@ -2612,7 +2612,7 @@
    "description": "A Scala Kubernetes client library",
    "fork": false,
    "archived": false,
-   "stars": 332,
+   "stars": 333,
    "language": "Scala",
    "language_color": "#c22d40",
    "commits": 1,
@@ -2631,7 +2631,7 @@
    "description": "A minimal, idiomatic Scala interface for HTTP",
    "fork": false,
    "archived": false,
-   "stars": 2630,
+   "stars": 2628,
    "language": "Scala",
    "language_color": "#c22d40",
    "commits": 5,
@@ -2861,7 +2861,7 @@
    "description": "sbt, the interactive build tool",
    "fork": false,
    "archived": false,
-   "stars": 4957,
+   "stars": 4960,
    "language": "Scala",
    "language_color": "#c22d40",
    "commits": 0,
@@ -2902,7 +2902,7 @@
    "description": "The Leon system for verification, synthesis, repair",
    "fork": false,
    "archived": false,
-   "stars": 168,
+   "stars": 170,
    "language": "Scala",
    "language_color": "#c22d40",
    "commits": 0,
@@ -3306,7 +3306,7 @@
    "description": "Kubernetes website and documentation repo: ",
    "fork": false,
    "archived": false,
-   "stars": 5434,
+   "stars": 5449,
    "language": "HTML",
    "language_color": "#e34c26",
    "commits": 1,
@@ -3325,7 +3325,7 @@
    "description": "Lean documentation authoring tool",
    "fork": false,
    "archived": false,
-   "stars": 411,
+   "stars": 420,
    "language": "Lean",
    "language_color": null,
    "commits": 0,
@@ -3459,7 +3459,7 @@
    "description": "Scala GraphQL implementation",
    "fork": false,
    "archived": false,
-   "stars": 1961,
+   "stars": 1962,
    "language": "Scala",
    "language_color": "#c22d40",
    "commits": 0,
@@ -3498,7 +3498,7 @@
    "description": "Code formatter for Scala",
    "fork": false,
    "archived": false,
-   "stars": 1494,
+   "stars": 1495,
    "language": "Scala",
    "language_color": "#c22d40",
    "commits": 0,
@@ -3517,7 +3517,7 @@
    "description": "A cloud-native Pipeline resource.",
    "fork": false,
    "archived": false,
-   "stars": 9111,
+   "stars": 9117,
    "language": "Go",
    "language_color": "#00ADD8",
    "commits": 0,
@@ -3555,7 +3555,7 @@
    "description": "Expressive types for Spark.",
    "fork": false,
    "archived": false,
-   "stars": 898,
+   "stars": 900,
    "language": "Scala",
    "language_color": "#c22d40",
    "commits": 0,
@@ -3593,7 +3593,7 @@
    "description": "Web-based notebook that enables data-driven, interactive data analytics and collaborative documents with SQL, Scala and more.",
    "fork": false,
    "archived": false,
-   "stars": 6670,
+   "stars": 6671,
    "language": "Java",
    "language_color": "#b07219",
    "commits": 0,
@@ -3651,7 +3651,7 @@
    "description": "Verification framework and tool for higher-order Scala programs. https://gitlab.epfl.ch/lara/stainless",
    "fork": false,
    "archived": false,
-   "stars": 417,
+   "stars": 418,
    "language": "Scala",
    "language_color": "#c22d40",
    "commits": 0,
@@ -3660,6 +3660,25 @@
    "issues": 2,
    "years": [
     2020
+   ],
+   "total": 2
+  },
+  {
+   "repo": "fgdorais/lean4-unicode-basic",
+   "owner": "fgdorais",
+   "url": "https://github.com/fgdorais/lean4-unicode-basic",
+   "description": "Basic Unicode support for Lean 4",
+   "fork": false,
+   "archived": false,
+   "stars": 16,
+   "language": "C",
+   "language_color": "#555555",
+   "commits": 0,
+   "prs": 0,
+   "reviews": 0,
+   "issues": 2,
+   "years": [
+    2026
    ],
    "total": 2
   },
@@ -3786,7 +3805,7 @@
    "description": "JPype is cross language bridge to allow Python programs full access to Java class libraries.",
    "fork": false,
    "archived": false,
-   "stars": 1297,
+   "stars": 1296,
    "language": "Python",
    "language_color": "#3572A5",
    "commits": 0,
@@ -3805,7 +3824,7 @@
    "description": "Reactive Microservices for the JVM",
    "fork": false,
    "archived": false,
-   "stars": 2628,
+   "stars": 2627,
    "language": "Scala",
    "language_color": "#c22d40",
    "commits": 0,
@@ -3844,7 +3863,7 @@
    "description": "The \"batteries included\" extended library for the Lean programming language and theorem prover",
    "fork": false,
    "archived": false,
-   "stars": 440,
+   "stars": 445,
    "language": "Lean",
    "language_color": null,
    "commits": 0,
@@ -4129,7 +4148,7 @@
    "description": "The Scala 3 compiler, also known as Dotty.",
    "fork": false,
    "archived": false,
-   "stars": 6339,
+   "stars": 6340,
    "language": "Scala",
    "language_color": "#c22d40",
    "commits": 0,
@@ -4320,7 +4339,7 @@
    "description": null,
    "fork": false,
    "archived": false,
-   "stars": 1268,
+   "stars": 1267,
    "language": "Groovy",
    "language_color": "#4298b8",
    "commits": 0,
@@ -4339,7 +4358,7 @@
    "description": "Pure Scala Artifact Fetching",
    "fork": false,
    "archived": false,
-   "stars": 2143,
+   "stars": 2142,
    "language": "Scala",
    "language_color": "#c22d40",
    "commits": 0,
@@ -4377,7 +4396,7 @@
    "description": "Code repo for Functional and Reactive Domain Modeling",
    "fork": false,
    "archived": false,
-   "stars": 467,
+   "stars": 466,
    "language": "Scala",
    "language_color": "#c22d40",
    "commits": 0,
@@ -4396,7 +4415,7 @@
    "description": "A collection of Dev Container Features managed by Dev Container spec maintainers. See https://github.com/devcontainers/feature-starter to publish your own",
    "fork": false,
    "archived": false,
-   "stars": 1557,
+   "stars": 1558,
    "language": "Shell",
    "language_color": "#89e051",
    "commits": 0,
@@ -4453,7 +4472,7 @@
    "description": "The efficient SMT-based context-bounded model checker (ESBMC)",
    "fork": false,
    "archived": false,
-   "stars": 547,
+   "stars": 553,
    "language": "C++",
    "language_color": "#f34b7d",
    "commits": 0,
@@ -4462,25 +4481,6 @@
    "issues": 1,
    "years": [
     2025
-   ],
-   "total": 1
-  },
-  {
-   "repo": "fgdorais/lean4-unicode-basic",
-   "owner": "fgdorais",
-   "url": "https://github.com/fgdorais/lean4-unicode-basic",
-   "description": "Basic Unicode support for Lean 4",
-   "fork": false,
-   "archived": false,
-   "stars": 16,
-   "language": "C",
-   "language_color": "#555555",
-   "commits": 0,
-   "prs": 0,
-   "reviews": 0,
-   "issues": 1,
-   "years": [
-    2026
    ],
    "total": 1
   },
@@ -4510,7 +4510,7 @@
    "description": "The Git interface you've been missing all your life has finally arrived.",
    "fork": false,
    "archived": false,
-   "stars": 12170,
+   "stars": 12176,
    "language": "Objective-C",
    "language_color": "#438eff",
    "commits": 0,
@@ -4529,7 +4529,7 @@
    "description": "GitKraken CLI Releases and Documentation",
    "fork": false,
    "archived": false,
-   "stars": 468,
+   "stars": 471,
    "language": null,
    "language_color": null,
    "commits": 0,
@@ -4548,7 +4548,7 @@
    "description": "bandwidth monitor and rate estimator",
    "fork": false,
    "archived": false,
-   "stars": 1400,
+   "stars": 1401,
    "language": "C",
    "language_color": "#555555",
    "commits": 0,
@@ -4624,7 +4624,7 @@
    "description": "draw.io is a JavaScript, client-side editor for general diagramming.",
    "fork": false,
    "archived": false,
-   "stars": 9526,
+   "stars": 9658,
    "language": "JavaScript",
    "language_color": "#f1e05a",
    "commits": 0,
@@ -4757,7 +4757,7 @@
    "description": "Customization of kubernetes YAML configurations",
    "fork": false,
    "archived": false,
-   "stars": 12211,
+   "stars": 12222,
    "language": "Go",
    "language_color": "#00ADD8",
    "commits": 0,
@@ -4776,7 +4776,7 @@
    "description": "Build structured Proof Blueprints with Verso",
    "fork": false,
    "archived": false,
-   "stars": 51,
+   "stars": 52,
    "language": "Lean",
    "language_color": null,
    "commits": 0,
@@ -4833,7 +4833,7 @@
    "description": "Re-Connectable secure remote shell",
    "fork": false,
    "archived": false,
-   "stars": 3956,
+   "stars": 3964,
    "language": "C++",
    "language_color": "#f34b7d",
    "commits": 0,
@@ -4871,7 +4871,7 @@
    "description": "F\u00b4 - A flight software and embedded systems framework",
    "fork": false,
    "archived": false,
-   "stars": 11896,
+   "stars": 11906,
    "language": "C++",
    "language_color": "#f34b7d",
    "commits": 0,
@@ -5175,7 +5175,7 @@
    "description": "sbt plugin that can check Maven and Ivy repositories for dependency updates",
    "fork": false,
    "archived": false,
-   "stars": 771,
+   "stars": 772,
    "language": "Scala",
    "language_color": "#c22d40",
    "commits": 0,
@@ -5194,7 +5194,7 @@
    "description": "K Framework Tools 7.0",
    "fork": false,
    "archived": false,
-   "stars": 611,
+   "stars": 610,
    "language": "Python",
    "language_color": "#3572A5",
    "commits": 0,
@@ -5251,7 +5251,7 @@
    "description": "Scala.js, the Scala to JavaScript compiler",
    "fork": false,
    "archived": false,
-   "stars": 4711,
+   "stars": 4712,
    "language": "Scala",
    "language_color": "#c22d40",
    "commits": 0,
@@ -5270,7 +5270,7 @@
    "description": "Your favorite language gets closer to bare metal.",
    "fork": false,
    "archived": false,
-   "stars": 4707,
+   "stars": 4711,
    "language": "Scala",
    "language_color": "#c22d40",
    "commits": 0,
@@ -5308,7 +5308,7 @@
    "description": "Interactive and Reactive Data Science using Scala and Spark.",
    "fork": false,
    "archived": false,
-   "stars": 3135,
+   "stars": 3134,
    "language": "JavaScript",
    "language_color": "#f1e05a",
    "commits": 0,
@@ -5365,7 +5365,7 @@
    "description": "LeanRDF: native RDF 1.1 model and entailment semantics in Lean 4, with Elpi search and a verified certificate checker",
    "fork": false,
    "archived": false,
-   "stars": 50,
+   "stars": 59,
    "language": "Lean",
    "language_color": null,
    "commits": 0,
@@ -5384,7 +5384,7 @@
    "description": "Warp is an agentic development environment, born out of the terminal.",
    "fork": false,
    "archived": false,
-   "stars": 66098,
+   "stars": 66180,
    "language": "Rust",
    "language_color": "#dea584",
    "commits": 0,
@@ -5455,34 +5455,6 @@
   }
  ],
  "calendar": [
-  {
-   "date": "2025-11-23",
-   "contributionCount": 0
-  },
-  {
-   "date": "2025-11-24",
-   "contributionCount": 0
-  },
-  {
-   "date": "2025-11-25",
-   "contributionCount": 0
-  },
-  {
-   "date": "2025-11-26",
-   "contributionCount": 0
-  },
-  {
-   "date": "2025-11-27",
-   "contributionCount": 0
-  },
-  {
-   "date": "2025-11-28",
-   "contributionCount": 0
-  },
-  {
-   "date": "2025-11-29",
-   "contributionCount": 0
-  },
   {
    "date": "2025-11-30",
    "contributionCount": 0
@@ -6893,7 +6865,7 @@
   },
   {
    "date": "2026-11-17",
-   "contributionCount": 98
+   "contributionCount": 97
   },
   {
    "date": "2026-11-18",
@@ -6909,7 +6881,7 @@
   },
   {
    "date": "2026-11-21",
-   "contributionCount": 18
+   "contributionCount": 17
   },
   {
    "date": "2026-11-22",
@@ -6917,7 +6889,35 @@
   },
   {
    "date": "2026-11-23",
-   "contributionCount": 13
+   "contributionCount": 47
+  },
+  {
+   "date": "2026-11-24",
+   "contributionCount": 49
+  },
+  {
+   "date": "2026-11-25",
+   "contributionCount": 24
+  },
+  {
+   "date": "2026-11-26",
+   "contributionCount": 32
+  },
+  {
+   "date": "2026-11-27",
+   "contributionCount": 41
+  },
+  {
+   "date": "2026-11-28",
+   "contributionCount": 45
+  },
+  {
+   "date": "2026-11-29",
+   "contributionCount": 30
+  },
+  {
+   "date": "2026-11-30",
+   "contributionCount": 7
   }
  ]
 }

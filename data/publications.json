@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-23",
+ "generated": "2026-11-30",
  "count": 72,
  "publications": [
   {
@@ -100,7 +100,7 @@
     "openalex",
     "orcid"
    ],
-   "citations": 33,
+   "citations": 35,
    "open_access_url": "https://arxiv.org/pdf/2303.17751",
    "dblp_key": "journals/tcps/IncerBGMPRYBCMSS25",
    "openalex_id": "W4404482918"
@@ -196,7 +196,7 @@
     "dblp",
     "openalex"
    ],
-   "citations": 1,
+   "citations": 2,
    "open_access_url": "https://arxiv.org/pdf/2409.02218",
    "dblp_key": "journals/corr/abs-2409-02218",
    "openalex_id": "W4403159949"
@@ -249,7 +249,7 @@
     "dblp",
     "openalex"
    ],
-   "citations": 38,
+   "citations": 39,
    "open_access_url": null,
    "dblp_key": "conf/models/ElaasarRWOHH23",
    "openalex_id": "W4390117289"
@@ -271,7 +271,7 @@
    "sources": [
     "openalex"
    ],
-   "citations": 16,
+   "citations": 17,
    "open_access_url": null,
    "openalex_id": "W4385237231"
   },
@@ -317,6 +317,27 @@
    "openalex_id": "W4386309368"
   },
   {
+   "title": "Semantic Modeling for Power Management Using CAESAR",
+   "authors": [
+    "D. A. Wagner",
+    "Mark Chodas",
+    "Maged Elaasar",
+    "J. Steven Jenkins",
+    "N. Rouquette"
+   ],
+   "year": 2023,
+   "venue": "Springer eBooks",
+   "type": "incollection",
+   "doi": "10.1007/978-3-030-93582-5_81",
+   "url": "https://doi.org/10.1007/978-3-030-93582-5_81",
+   "sources": [
+    "openalex"
+   ],
+   "citations": 3,
+   "open_access_url": null,
+   "openalex_id": "W4385237207"
+  },
+  {
    "title": "Computational Hypergraph Discovery, a Gaussian Process framework for connecting the dots",
    "authors": [
     "Théo Bourdais",
@@ -337,27 +358,6 @@
    "citations": null,
    "open_access_url": null,
    "dblp_key": "journals/corr/abs-2311-17007"
-  },
-  {
-   "title": "Semantic Modeling for Power Management Using CAESAR",
-   "authors": [
-    "D. A. Wagner",
-    "Mark Chodas",
-    "Maged Elaasar",
-    "J. Steven Jenkins",
-    "N. Rouquette"
-   ],
-   "year": 2022,
-   "venue": "Springer eBooks",
-   "type": "incollection",
-   "doi": "10.1007/978-3-030-27486-3_81-1",
-   "url": "https://doi.org/10.1007/978-3-030-27486-3_81-1",
-   "sources": [
-    "openalex"
-   ],
-   "citations": 3,
-   "open_access_url": null,
-   "openalex_id": "W4285233255"
   },
   {
    "title": "CAESAR Model-Based Approach to Harness Design",
@@ -412,7 +412,7 @@
    "sources": [
     "openalex"
    ],
-   "citations": 3,
+   "citations": 1,
    "open_access_url": "https://doi.org/10.25549/usctheses-c20-607441",
    "openalex_id": "W2260801045"
   },
@@ -460,7 +460,7 @@
     "ntrs",
     "openalex"
    ],
-   "citations": 24,
+   "citations": 23,
    "open_access_url": null,
    "openalex_id": "W2329309348"
   },
@@ -481,7 +481,7 @@
     "dblp",
     "openalex"
    ],
-   "citations": 7,
+   "citations": 8,
    "open_access_url": "https://www.sciencedirect.com/science/article/pii/S1877050913000148/pdf",
    "dblp_key": "journals/procedia/HerzigRFJ13",
    "openalex_id": "W2079493878"
@@ -554,9 +554,35 @@
     "ntrs",
     "openalex"
    ],
-   "citations": 66,
+   "citations": 62,
    "open_access_url": null,
    "openalex_id": "W2073934093"
+  },
+  {
+   "title": "Evaluating a Fractionated Spacecraft system: A business case tool for DARPA's F6 program",
+   "authors": [
+    "S. Cornford",
+    "Robert Shishko",
+    "S. D. Wall",
+    "Bjorn F. Cole",
+    "Steven Jenkins",
+    "N. Rouquette",
+    "Gregory F. Dubos",
+    "Thomas P. Ryan",
+    "P. Zarifian",
+    "B. Durham"
+   ],
+   "year": 2012,
+   "venue": "IEEE Aerospace Conference (AERO)",
+   "type": "inproceedings",
+   "doi": "10.1109/aero.2012.6187435",
+   "url": "https://doi.org/10.1109/aero.2012.6187435",
+   "sources": [
+    "openalex"
+   ],
+   "citations": 18,
+   "open_access_url": null,
+   "openalex_id": "W2012755956"
   },
   {
    "title": "Semantically-Rigorous Systems Engineering Modeling Using Sysml and OWL",
@@ -573,35 +599,9 @@
     "ntrs",
     "openalex"
    ],
-   "citations": 24,
+   "citations": 17,
    "open_access_url": null,
    "openalex_id": "W1482579604"
-  },
-  {
-   "title": "Evaluating a Fractionated Spacecraft system: A business case tool for DARPA's F6 program",
-   "authors": [
-    "S. Cornford",
-    "Robert Shishko",
-    "S. D. Wall",
-    "Bjorn F. Cole",
-    "Steven Jenkins",
-    "N. Rouquette",
-    "G. Dubos",
-    "Thomas P. Ryan",
-    "P. Zarifian",
-    "B. Durham"
-   ],
-   "year": 2012,
-   "venue": "IEEE Aerospace Conference (AERO)",
-   "type": "inproceedings",
-   "doi": "10.1109/aero.2012.6187435",
-   "url": "https://doi.org/10.1109/aero.2012.6187435",
-   "sources": [
-    "openalex"
-   ],
-   "citations": 19,
-   "open_access_url": null,
-   "openalex_id": "W2012755956"
   },
   {
    "title": "Semantically-Rigorous Systems Engineering Using SysML and OWL",
@@ -618,7 +618,7 @@
     "ntrs",
     "openalex"
    ],
-   "citations": 7,
+   "citations": 5,
    "open_access_url": null,
    "openalex_id": "W1482403111"
   },
@@ -631,7 +631,7 @@
    "year": 2012,
    "venue": "NASA Technical Reports Server (NASA)",
    "type": "techreport",
-   "doi": null,
+   "doi": "http://hdl.handle.net/2014/42860",
    "url": "https://ntrs.nasa.gov/search.jsp?R=20140002119",
    "sources": [
     "ntrs",
@@ -738,7 +738,7 @@
    "sources": [
     "openalex"
    ],
-   "citations": 134,
+   "citations": 128,
    "open_access_url": "http://urn.kb.se/resolve?urn=urn:nbn:se:liu:diva-110236",
    "openalex_id": "W2065457963"
   },
@@ -758,7 +758,7 @@
     "dblp",
     "openalex"
    ],
-   "citations": 64,
+   "citations": 48,
    "open_access_url": null,
    "dblp_key": "conf/models/2010-1",
    "openalex_id": "W2612017095"
@@ -779,7 +779,7 @@
     "dblp",
     "openalex"
    ],
-   "citations": 50,
+   "citations": 11,
    "open_access_url": null,
    "dblp_key": "conf/models/2010-2",
    "openalex_id": "W1666808443"
@@ -861,7 +861,7 @@
     "dblp",
     "openalex"
    ],
-   "citations": 7,
+   "citations": 6,
    "open_access_url": "https://doi.org/10.14279/tuj.eceasst.24.327",
    "dblp_key": "journals/eceasst/Chimiak-OpokaDSR09",
    "openalex_id": "W2113224060"
@@ -925,7 +925,7 @@
     "dblp",
     "openalex"
    ],
-   "citations": 9,
+   "citations": 5,
    "open_access_url": "http://eudl.eu/pdf/10.4108/ICST.AUTONOMICS2008.4354",
    "dblp_key": "conf/autonomics/DechevRPS08",
    "openalex_id": "W2101990932"
@@ -946,7 +946,7 @@
     "ntrs",
     "openalex"
    ],
-   "citations": 3,
+   "citations": 2,
    "open_access_url": null,
    "openalex_id": "W817297304"
   },
@@ -984,7 +984,7 @@
     "dblp",
     "openalex"
    ],
-   "citations": 24,
+   "citations": 21,
    "open_access_url": null,
    "dblp_key": "conf/ipps/ClarkJR04",
    "openalex_id": "W2157737196"
@@ -1016,7 +1016,7 @@
     "dblp",
     "openalex"
    ],
-   "citations": 21,
+   "citations": 19,
    "open_access_url": null,
    "dblp_key": "conf/isese/BoehmBGGHLMMMMPRRR04",
    "openalex_id": "W4243347462"
@@ -1026,7 +1026,7 @@
    "authors": [
     "Barry Boehm",
     "Jesal Bhuta",
-    "David Garlan",
+    "David B. Garlan",
     "Eric Gradman",
     "LiGuo Huang",
     "Alexander Lam",
@@ -1047,7 +1047,7 @@
    "sources": [
     "openalex"
    ],
-   "citations": 3,
+   "citations": 1,
    "open_access_url": null,
    "openalex_id": "W1257772493"
   },
@@ -1116,7 +1116,7 @@
     "Edward B. Gamble",
     "Bob Kanefsky",
     "James Kurien",
-    "W. Millar",
+    "William Millar",
     "Nicola Muscettola",
     "P. Pandurang Nayak",
     "Barney Pell",
@@ -1134,26 +1134,9 @@
     "ntrs",
     "openalex"
    ],
-   "citations": 143,
+   "citations": 127,
    "open_access_url": null,
    "openalex_id": "W2133558947"
-  },
-  {
-   "title": "The Mission Data System's software architecture framework",
-   "authors": [
-    "N. Rouquette"
-   ],
-   "year": 2002,
-   "venue": "NASA Technical Reports Server (NASA)",
-   "type": "inproceedings",
-   "doi": null,
-   "url": "https://ntrs.nasa.gov/search.jsp?R=20060029534",
-   "sources": [
-    "openalex"
-   ],
-   "citations": 1,
-   "open_access_url": null,
-   "openalex_id": "W850426979"
   },
   {
    "title": "Event-based systems and software architecture: out of the shadows and into the mainstream",
@@ -1173,11 +1156,28 @@
    "openalex_id": "W901302793"
   },
   {
+   "title": "The Mission Data System's software architecture framework",
+   "authors": [
+    "N. Rouquette"
+   ],
+   "year": 2002,
+   "venue": "NASA Technical Reports Server (NASA)",
+   "type": "inproceedings",
+   "doi": null,
+   "url": "https://ntrs.nasa.gov/search.jsp?R=20060029534",
+   "sources": [
+    "openalex"
+   ],
+   "citations": 0,
+   "open_access_url": null,
+   "openalex_id": "W850426979"
+  },
+  {
    "title": "Dependable autonomous systems = knowing well what to do + knowing how to do it well",
    "authors": [
     "N. Rouquette",
     "Nenad Medvidović",
-    "David Garlan"
+    "David B. Garlan"
    ],
    "year": 2001,
    "venue": "NASA Technical Reports Server (NASA)",
@@ -1217,7 +1217,7 @@
     "dblp",
     "openalex"
    ],
-   "citations": 48,
+   "citations": 47,
    "open_access_url": null,
    "dblp_key": "conf/ecai/RajanBDGKKMMNRSTT00",
    "openalex_id": "W202104474"
@@ -1246,7 +1246,7 @@
     "ntrs",
     "openalex"
    ],
-   "citations": 9,
+   "citations": 4,
    "open_access_url": null,
    "openalex_id": "W808653495"
   },
@@ -1356,7 +1356,7 @@
    "sources": [
     "openalex"
    ],
-   "citations": 14,
+   "citations": 9,
    "open_access_url": null,
    "openalex_id": "W1969641053"
   },
@@ -1454,7 +1454,7 @@
     "ntrs",
     "openalex"
    ],
-   "citations": 2,
+   "citations": 1,
    "open_access_url": null,
    "openalex_id": "W772117900"
   },
@@ -1514,7 +1514,7 @@
     "ntrs",
     "openalex"
    ],
-   "citations": 16,
+   "citations": 12,
    "open_access_url": null,
    "openalex_id": "W1978677140"
   },
@@ -1554,7 +1554,7 @@
     "ntrs",
     "openalex"
    ],
-   "citations": 5,
+   "citations": 3,
    "open_access_url": null,
    "openalex_id": "W849549859"
   },
@@ -1574,7 +1574,7 @@
     "ntrs",
     "openalex"
    ],
-   "citations": 5,
+   "citations": 3,
    "open_access_url": null,
    "openalex_id": "W1964636398"
   }
