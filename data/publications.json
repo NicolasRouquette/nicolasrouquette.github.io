@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30",
+ "generated": "2026-12-07",
  "count": 72,
  "publications": [
   {
@@ -249,7 +249,7 @@
     "dblp",
     "openalex"
    ],
-   "citations": 39,
+   "citations": 40,
    "open_access_url": null,
    "dblp_key": "conf/models/ElaasarRWOHH23",
    "openalex_id": "W4390117289"
@@ -259,7 +259,7 @@
    "authors": [
     "D. A. Wagner",
     "Mark Chodas",
-    "M. Elaasar",
+    "Maged Elaasar",
     "J. Steven Jenkins",
     "N. Rouquette"
    ],
@@ -271,7 +271,7 @@
    "sources": [
     "openalex"
    ],
-   "citations": 17,
+   "citations": 18,
    "open_access_url": null,
    "openalex_id": "W4385237231"
   },
@@ -512,7 +512,7 @@
   {
    "title": "Evaluating fractionated space systems - Status",
    "authors": [
-    "S. Cornford",
+    "Steven L. Cornford",
     "Steven Jenkins",
     "S. D. Wall",
     "Bjorn F. Cole",
@@ -554,14 +554,14 @@
     "ntrs",
     "openalex"
    ],
-   "citations": 62,
+   "citations": 63,
    "open_access_url": null,
    "openalex_id": "W2073934093"
   },
   {
    "title": "Evaluating a Fractionated Spacecraft system: A business case tool for DARPA's F6 program",
    "authors": [
-    "S. Cornford",
+    "Steven L. Cornford",
     "Robert Shishko",
     "S. D. Wall",
     "Bjorn F. Cole",
@@ -570,7 +570,7 @@
     "Gregory F. Dubos",
     "Thomas P. Ryan",
     "P. Zarifian",
-    "B. Durham"
+    "Bryce Durham"
    ],
    "year": 2012,
    "venue": "IEEE Aerospace Conference (AERO)",
@@ -631,7 +631,7 @@
    "year": 2012,
    "venue": "NASA Technical Reports Server (NASA)",
    "type": "techreport",
-   "doi": "http://hdl.handle.net/2014/42860",
+   "doi": null,
    "url": "https://ntrs.nasa.gov/search.jsp?R=20140002119",
    "sources": [
     "ntrs",
@@ -1032,7 +1032,7 @@
     "Alexander Lam",
     "Raymond J. Madachy",
     "Nenad Medvidović",
-    "Kenneth Meyer",
+    "K. Meyer",
     "Steven Meyers",
     "Gustavo Perez",
     "Kirk Reinholtz",
@@ -1048,7 +1048,7 @@
     "openalex"
    ],
    "citations": 1,
-   "open_access_url": null,
+   "open_access_url": "http://acme.able.cs.cmu.edu/pubs/uploads/pdf/ISESE04.pdf",
    "openalex_id": "W1257772493"
   },
   {
@@ -1217,7 +1217,7 @@
     "dblp",
     "openalex"
    ],
-   "citations": 47,
+   "citations": 49,
    "open_access_url": null,
    "dblp_key": "conf/ecai/RajanBDGKKMMNRSTT00",
    "openalex_id": "W202104474"
