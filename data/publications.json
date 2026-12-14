@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07",
+ "generated": "2026-12-14",
  "count": 72,
  "publications": [
   {
@@ -150,7 +150,7 @@
    "sources": [
     "openalex"
    ],
-   "citations": 16,
+   "citations": 15,
    "open_access_url": "https://doi.org/10.1073/pnas.2403449121",
    "openalex_id": "W4401213976"
   },
@@ -249,7 +249,7 @@
     "dblp",
     "openalex"
    ],
-   "citations": 40,
+   "citations": 39,
    "open_access_url": null,
    "dblp_key": "conf/models/ElaasarRWOHH23",
    "openalex_id": "W4390117289"
@@ -554,7 +554,7 @@
     "ntrs",
     "openalex"
    ],
-   "citations": 63,
+   "citations": 64,
    "open_access_url": null,
    "openalex_id": "W2073934093"
   },
@@ -580,7 +580,7 @@
    "sources": [
     "openalex"
    ],
-   "citations": 18,
+   "citations": 19,
    "open_access_url": null,
    "openalex_id": "W2012755956"
   },
@@ -738,7 +738,7 @@
    "sources": [
     "openalex"
    ],
-   "citations": 128,
+   "citations": 130,
    "open_access_url": "http://urn.kb.se/resolve?urn=urn:nbn:se:liu:diva-110236",
    "openalex_id": "W2065457963"
   },
@@ -758,7 +758,7 @@
     "dblp",
     "openalex"
    ],
-   "citations": 48,
+   "citations": 50,
    "open_access_url": null,
    "dblp_key": "conf/models/2010-1",
    "openalex_id": "W2612017095"
@@ -861,7 +861,7 @@
     "dblp",
     "openalex"
    ],
-   "citations": 6,
+   "citations": 7,
    "open_access_url": "https://doi.org/10.14279/tuj.eceasst.24.327",
    "dblp_key": "journals/eceasst/Chimiak-OpokaDSR09",
    "openalex_id": "W2113224060"
@@ -1134,7 +1134,7 @@
     "ntrs",
     "openalex"
    ],
-   "citations": 127,
+   "citations": 132,
    "open_access_url": null,
    "openalex_id": "W2133558947"
   },
@@ -1217,7 +1217,7 @@
     "dblp",
     "openalex"
    ],
-   "citations": 49,
+   "citations": 48,
    "open_access_url": null,
    "dblp_key": "conf/ecai/RajanBDGKKMMNRSTT00",
    "openalex_id": "W202104474"
@@ -1246,7 +1246,7 @@
     "ntrs",
     "openalex"
    ],
-   "citations": 4,
+   "citations": 5,
    "open_access_url": null,
    "openalex_id": "W808653495"
   },
@@ -1336,7 +1336,7 @@
     "dblp",
     "openalex"
    ],
-   "citations": 44,
+   "citations": 45,
    "open_access_url": null,
    "dblp_key": "journals/expert/BernardDRRWLN99",
    "openalex_id": "W1984500388"
