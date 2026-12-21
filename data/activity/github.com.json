@@ -4,16 +4,16 @@
  "profile_url": "https://github.com/NicolasRouquette",
  "kind": "github",
  "pr_label": "pull requests",
- "scope_note": "Public contributions only (6,888 further contributions are in private repositories)",
- "generated": "2026-12-14",
+ "scope_note": "Public contributions only (6,962 further contributions are in private repositories)",
+ "generated": "2026-12-21",
  "login": "NicolasRouquette",
  "since": 2012,
  "totals": {
-  "commits": 11450,
+  "commits": 11454,
   "prs": 422,
-  "reviews": 516,
-  "issues": 892,
-  "restricted": 6888
+  "reviews": 678,
+  "issues": 893,
+  "restricted": 6962
  },
  "years": {
   "2012": {
@@ -101,21 +101,21 @@
    "issues": 10
   },
   "2026": {
-   "commits": 5545,
+   "commits": 5549,
    "prs": 72,
-   "reviews": 494,
-   "issues": 37
+   "reviews": 656,
+   "issues": 38
   }
  },
  "orgs": [
   {
    "owner": "nasa-jpl",
    "repos": 5,
-   "commits": 4555,
+   "commits": 4559,
    "prs": 9,
-   "reviews": 373,
-   "issues": 6,
-   "total": 4943
+   "reviews": 535,
+   "issues": 7,
+   "total": 5110
   },
   {
    "owner": "JPL-IMCE",
@@ -901,15 +901,6 @@
    "total": 1
   },
   {
-   "owner": "NASA-IMPACT",
-   "repos": 1,
-   "commits": 0,
-   "prs": 0,
-   "reviews": 0,
-   "issues": 1,
-   "total": 1
-  },
-  {
    "owner": "nidi3",
    "repos": 1,
    "commits": 0,
@@ -991,6 +982,15 @@
    "total": 1
   },
   {
+   "owner": "team-odsi",
+   "repos": 1,
+   "commits": 0,
+   "prs": 0,
+   "reviews": 0,
+   "issues": 1,
+   "total": 1
+  },
+  {
    "owner": "TNO",
    "repos": 1,
    "commits": 0,
@@ -1049,12 +1049,12 @@
    "language_color": "#3d6ac9",
    "commits": 3719,
    "prs": 4,
-   "reviews": 314,
+   "reviews": 474,
    "issues": 4,
    "years": [
     2026
    ],
-   "total": 4041
+   "total": 4201
   },
   {
    "repo": "nasa-jpl/PropertyKindCalculus",
@@ -1066,14 +1066,14 @@
    "stars": 14,
    "language": "Lean",
    "language_color": "#3d6ac9",
-   "commits": 831,
+   "commits": 835,
    "prs": 2,
-   "reviews": 59,
-   "issues": 0,
+   "reviews": 61,
+   "issues": 1,
    "years": [
     2026
    ],
-   "total": 892
+   "total": 899
   },
   {
    "repo": "JPL-IMCE/gov.nasa.jpl.imce.oml",
@@ -1104,7 +1104,7 @@
    "description": "Open Source SysML v2 Implementation in Go",
    "fork": false,
    "archived": false,
-   "stars": 77,
+   "stars": 84,
    "language": "Go",
    "language_color": "#00ADD8",
    "commits": 629,
@@ -1756,7 +1756,7 @@
    "description": "A package for compositional system analysis and design",
    "fork": false,
    "archived": false,
-   "stars": 40,
+   "stars": 43,
    "language": "Python",
    "language_color": "#3572A5",
    "commits": 18,
@@ -1795,7 +1795,7 @@
    "description": " TorchLean is the first unified Lean 4 framework for neural-network specification, execution, and verification. ",
    "fork": false,
    "archived": false,
-   "stars": 245,
+   "stars": 273,
    "language": "Lean",
    "language_color": "#3d6ac9",
    "commits": 15,
@@ -1937,7 +1937,7 @@
    "description": "LeanRDF: native RDF 1.1 model and entailment semantics in Lean 4, with Elpi search and a verified certificate checker",
    "fork": false,
    "archived": false,
-   "stars": 64,
+   "stars": 66,
    "language": "Lean",
    "language_color": "#3d6ac9",
    "commits": 27,
@@ -2296,7 +2296,7 @@
    "description": "A project to digitalise results from physics into Lean.",
    "fork": false,
    "archived": false,
-   "stars": 964,
+   "stars": 994,
    "language": "Lean",
    "language_color": "#3d6ac9",
    "commits": 6,
@@ -2529,7 +2529,7 @@
    "description": "Lean 4 programming language and theorem prover",
    "fork": false,
    "archived": false,
-   "stars": 10947,
+   "stars": 11120,
    "language": "Lean",
    "language_color": "#3d6ac9",
    "commits": 2,
@@ -2569,7 +2569,7 @@
    "description": ":bike: A preprocessor for anyone writing specifications that converts source files into actual specs.",
    "fork": false,
    "archived": false,
-   "stars": 1346,
+   "stars": 1348,
    "language": "HTML",
    "language_color": "#e34c26",
    "commits": 5,
@@ -2629,7 +2629,7 @@
    "description": "OWL API main repository",
    "fork": false,
    "archived": false,
-   "stars": 950,
+   "stars": 952,
    "language": "Java",
    "language_color": "#b07219",
    "commits": 3,
@@ -2669,7 +2669,7 @@
    "description": "A minimal, idiomatic Scala interface for HTTP",
    "fork": false,
    "archived": false,
-   "stars": 2630,
+   "stars": 2628,
    "language": "Scala",
    "language_color": "#c22d40",
    "commits": 5,
@@ -2937,7 +2937,7 @@
    "description": "sbt, the interactive build tool",
    "fork": false,
    "archived": false,
-   "stars": 4962,
+   "stars": 4961,
    "language": "Scala",
    "language_color": "#c22d40",
    "commits": 0,
@@ -3286,7 +3286,7 @@
    "description": "JFrog CLI is a client that provides a simple interface that automates access to the JFrog products.",
    "fork": false,
    "archived": false,
-   "stars": 597,
+   "stars": 598,
    "language": "Go",
    "language_color": "#00ADD8",
    "commits": 0,
@@ -3363,7 +3363,7 @@
    "description": "Kubernetes website and documentation repo: ",
    "fork": false,
    "archived": false,
-   "stars": 5458,
+   "stars": 5462,
    "language": "HTML",
    "language_color": "#e34c26",
    "commits": 1,
@@ -3382,7 +3382,7 @@
    "description": "Lean documentation authoring tool",
    "fork": false,
    "archived": false,
-   "stars": 432,
+   "stars": 438,
    "language": "Lean",
    "language_color": "#3d6ac9",
    "commits": 0,
@@ -3497,7 +3497,7 @@
    "description": "Skills to help your agent use OpenSysML better",
    "fork": false,
    "archived": false,
-   "stars": 3,
+   "stars": 4,
    "language": "SysML",
    "language_color": "#3F51B5",
    "commits": 3,
@@ -3516,7 +3516,7 @@
    "description": "Scala GraphQL implementation",
    "fork": false,
    "archived": false,
-   "stars": 1961,
+   "stars": 1960,
    "language": "Scala",
    "language_color": "#c22d40",
    "commits": 0,
@@ -3574,7 +3574,7 @@
    "description": "A cloud-native Pipeline resource.",
    "fork": false,
    "archived": false,
-   "stars": 9127,
+   "stars": 9133,
    "language": "Go",
    "language_color": "#00ADD8",
    "commits": 0,
@@ -3631,7 +3631,7 @@
    "description": "Scala kernel for Jupyter",
    "fork": false,
    "archived": false,
-   "stars": 1629,
+   "stars": 1631,
    "language": "Scala",
    "language_color": "#c22d40",
    "commits": 0,
@@ -3650,7 +3650,7 @@
    "description": "Web-based notebook that enables data-driven, interactive data analytics and collaborative documents with SQL, Scala and more.",
    "fork": false,
    "archived": false,
-   "stars": 6676,
+   "stars": 6675,
    "language": "Java",
    "language_color": "#b07219",
    "commits": 0,
@@ -3708,7 +3708,7 @@
    "description": "Verification framework and tool for higher-order Scala programs.",
    "fork": false,
    "archived": false,
-   "stars": 421,
+   "stars": 423,
    "language": "Scala",
    "language_color": "#c22d40",
    "commits": 0,
@@ -3862,7 +3862,7 @@
    "description": "JPype is cross language bridge to allow Python programs full access to Java class libraries.",
    "fork": false,
    "archived": false,
-   "stars": 1301,
+   "stars": 1302,
    "language": "Python",
    "language_color": "#3572A5",
    "commits": 0,
@@ -3881,7 +3881,7 @@
    "description": "Reactive Microservices for the JVM",
    "fork": false,
    "archived": false,
-   "stars": 2628,
+   "stars": 2627,
    "language": "Scala",
    "language_color": "#c22d40",
    "commits": 0,
@@ -4205,7 +4205,7 @@
    "description": "The Scala 3 compiler, also known as Dotty.",
    "fork": false,
    "archived": false,
-   "stars": 6351,
+   "stars": 6347,
    "language": "Scala",
    "language_color": "#c22d40",
    "commits": 0,
@@ -4282,7 +4282,7 @@
    "description": "Repository for the git-meta project -- build your own monorepo using Git submodules",
    "fork": false,
    "archived": false,
-   "stars": 235,
+   "stars": 234,
    "language": "JavaScript",
    "language_color": "#f1e05a",
    "commits": 0,
@@ -4339,7 +4339,7 @@
    "description": "Blueprint for the PNT+ Project",
    "fork": false,
    "archived": false,
-   "stars": 361,
+   "stars": 362,
    "language": "Lean",
    "language_color": "#3d6ac9",
    "commits": 0,
@@ -4396,7 +4396,7 @@
    "description": null,
    "fork": false,
    "archived": false,
-   "stars": 1267,
+   "stars": 1266,
    "language": "Groovy",
    "language_color": "#4298b8",
    "commits": 0,
@@ -4415,7 +4415,7 @@
    "description": "Pure Scala Artifact Fetching",
    "fork": false,
    "archived": false,
-   "stars": 2146,
+   "stars": 2145,
    "language": "Scala",
    "language_color": "#c22d40",
    "commits": 0,
@@ -4472,7 +4472,7 @@
    "description": "A collection of Dev Container Features managed by Dev Container spec maintainers. See https://github.com/devcontainers/feature-starter to publish your own",
    "fork": false,
    "archived": false,
-   "stars": 1563,
+   "stars": 1565,
    "language": "Shell",
    "language_color": "#89e051",
    "commits": 0,
@@ -4529,7 +4529,7 @@
    "description": "The efficient SMT-based context-bounded model checker (ESBMC)",
    "fork": false,
    "archived": false,
-   "stars": 560,
+   "stars": 565,
    "language": "C++",
    "language_color": "#f34b7d",
    "commits": 0,
@@ -4567,7 +4567,7 @@
    "description": "The Git interface you've been missing all your life has finally arrived.",
    "fork": false,
    "archived": false,
-   "stars": 12195,
+   "stars": 12199,
    "language": "Objective-C",
    "language_color": "#438eff",
    "commits": 0,
@@ -4586,7 +4586,7 @@
    "description": "GitKraken CLI Releases and Documentation",
    "fork": false,
    "archived": false,
-   "stars": 472,
+   "stars": 473,
    "language": null,
    "language_color": null,
    "commits": 0,
@@ -4605,7 +4605,7 @@
    "description": "bandwidth monitor and rate estimator",
    "fork": false,
    "archived": false,
-   "stars": 1404,
+   "stars": 1406,
    "language": "C",
    "language_color": "#555555",
    "commits": 0,
@@ -4643,7 +4643,7 @@
    "description": "Scala plugin for IntelliJ IDEA",
    "fork": false,
    "archived": false,
-   "stars": 1230,
+   "stars": 1231,
    "language": "Scala",
    "language_color": "#c22d40",
    "commits": 0,
@@ -4681,7 +4681,7 @@
    "description": "draw.io is a JavaScript, client-side editor for general diagramming.",
    "fork": false,
    "archived": false,
-   "stars": 9877,
+   "stars": 9984,
    "language": "JavaScript",
    "language_color": "#f1e05a",
    "commits": 0,
@@ -4795,7 +4795,7 @@
    "description": "Pharos - The Kubernetes Distribution",
    "fork": false,
    "archived": false,
-   "stars": 306,
+   "stars": 307,
    "language": "Ruby",
    "language_color": "#701516",
    "commits": 0,
@@ -4814,7 +4814,7 @@
    "description": "Customization of kubernetes YAML configurations",
    "fork": false,
    "archived": false,
-   "stars": 12235,
+   "stars": 12238,
    "language": "Go",
    "language_color": "#00ADD8",
    "commits": 0,
@@ -4890,7 +4890,7 @@
    "description": "Re-Connectable secure remote shell",
    "fork": false,
    "archived": false,
-   "stars": 3971,
+   "stars": 3980,
    "language": "C++",
    "language_color": "#f34b7d",
    "commits": 0,
@@ -4903,32 +4903,13 @@
    "total": 1
   },
   {
-   "repo": "NASA-IMPACT/veda-docs",
-   "owner": "NASA-IMPACT",
-   "url": "https://github.com/NASA-IMPACT/veda-docs",
-   "description": "Documentation for the VEDA Project",
-   "fork": false,
-   "archived": false,
-   "stars": 10,
-   "language": "Jupyter Notebook",
-   "language_color": "#DA5B0B",
-   "commits": 0,
-   "prs": 0,
-   "reviews": 0,
-   "issues": 1,
-   "years": [
-    2026
-   ],
-   "total": 1
-  },
-  {
    "repo": "nasa/fprime",
    "owner": "nasa",
    "url": "https://github.com/nasa/fprime",
    "description": "F\u00b4 - A flight software and embedded systems framework",
    "fork": false,
    "archived": false,
-   "stars": 11933,
+   "stars": 11952,
    "language": "C++",
    "language_color": "#f34b7d",
    "commits": 0,
@@ -5080,7 +5061,7 @@
    "description": "Use graphviz with pure java",
    "fork": false,
    "archived": false,
-   "stars": 960,
+   "stars": 961,
    "language": "Java",
    "language_color": "#b07219",
    "commits": 0,
@@ -5308,7 +5289,7 @@
    "description": "Your favorite language gets closer to bare metal.",
    "fork": false,
    "archived": false,
-   "stars": 4721,
+   "stars": 4725,
    "language": "Scala",
    "language_color": "#c22d40",
    "commits": 0,
@@ -5346,7 +5327,7 @@
    "description": "Interactive and Reactive Data Science using Scala and Spark.",
    "fork": false,
    "archived": false,
-   "stars": 3134,
+   "stars": 3133,
    "language": "JavaScript",
    "language_color": "#f1e05a",
    "commits": 0,
@@ -5355,6 +5336,25 @@
    "issues": 1,
    "years": [
     2016
+   ],
+   "total": 1
+  },
+  {
+   "repo": "team-odsi/veda-docs",
+   "owner": "team-odsi",
+   "url": "https://github.com/team-odsi/veda-docs",
+   "description": "Documentation for the VEDA Project",
+   "fork": false,
+   "archived": false,
+   "stars": 10,
+   "language": "Jupyter Notebook",
+   "language_color": "#DA5B0B",
+   "commits": 0,
+   "prs": 0,
+   "reviews": 0,
+   "issues": 1,
+   "years": [
+    2026
    ],
    "total": 1
   },
@@ -5403,7 +5403,7 @@
    "description": "Warp is an agentic development environment, born out of the terminal.",
    "fork": false,
    "archived": false,
-   "stars": 66322,
+   "stars": 66375,
    "language": "Rust",
    "language_color": "#dea584",
    "commits": 0,
@@ -5422,7 +5422,7 @@
    "description": "Example configuration to create Kubernetes clusters powered by ignite and gitops",
    "fork": false,
    "archived": true,
-   "stars": 342,
+   "stars": 341,
    "language": "Shell",
    "language_color": "#89e051",
    "commits": 0,
@@ -5474,34 +5474,6 @@
   }
  ],
  "calendar": [
-  {
-   "date": "2025-12-14",
-   "contributionCount": 0
-  },
-  {
-   "date": "2025-12-15",
-   "contributionCount": 0
-  },
-  {
-   "date": "2025-12-16",
-   "contributionCount": 0
-  },
-  {
-   "date": "2025-12-17",
-   "contributionCount": 1
-  },
-  {
-   "date": "2025-12-18",
-   "contributionCount": 0
-  },
-  {
-   "date": "2025-12-19",
-   "contributionCount": 0
-  },
-  {
-   "date": "2025-12-20",
-   "contributionCount": 0
-  },
   {
    "date": "2025-12-21",
    "contributionCount": 0
@@ -6936,7 +6908,35 @@
   },
   {
    "date": "2026-12-14",
-   "contributionCount": 11
+   "contributionCount": 46
+  },
+  {
+   "date": "2026-12-15",
+   "contributionCount": 21
+  },
+  {
+   "date": "2026-12-16",
+   "contributionCount": 24
+  },
+  {
+   "date": "2026-12-17",
+   "contributionCount": 51
+  },
+  {
+   "date": "2026-12-18",
+   "contributionCount": 22
+  },
+  {
+   "date": "2026-12-19",
+   "contributionCount": 29
+  },
+  {
+   "date": "2026-12-20",
+   "contributionCount": 46
+  },
+  {
+   "date": "2026-12-21",
+   "contributionCount": 13
   }
  ]
 }

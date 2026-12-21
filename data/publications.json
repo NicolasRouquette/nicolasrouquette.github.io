@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-14",
- "count": 72,
+ "generated": "2026-12-21",
+ "count": 73,
  "publications": [
   {
    "title": "An Engineering Life-Cycle Assurance Process for Autonomous Space Systems",
@@ -8,7 +8,7 @@
     "Alessandro Pinto",
     "Caleb Wagner",
     "Klaus Havelund",
-    "Nicolas Rouquette"
+    "Nicolas F. Rouquette"
    ],
    "year": 2026,
    "venue": "IEEE Aerospace Conference (AERO)",
@@ -23,6 +23,25 @@
    "openalex_id": "W7162128820"
   },
   {
+   "title": "Adversarial Development of Component Based Systems using SI",
+   "authors": [
+    "Robert L. Bocchino",
+    "Klaus Havelund",
+    "Nicolas F. Rouquette"
+   ],
+   "year": 2026,
+   "venue": "JPL Data",
+   "type": "misc",
+   "doi": "10.48577/jpl.jnzjxk",
+   "url": "https://doi.org/10.48577/jpl.jnzjxk",
+   "sources": [
+    "openalex"
+   ],
+   "citations": 0,
+   "open_access_url": "https://doi.org/10.48577/jpl.jnzjxk",
+   "openalex_id": "W7250967287"
+  },
+  {
    "title": "Autonomous Onboard Planning, Execution and Resource Management for the Endurance Lunar Rover",
    "authors": [
     "Michel D. Ingham",
@@ -32,9 +51,9 @@
     "Tristan D. Hasseler",
     "Bennett Huffmann",
     "Katharine Patterson",
-    "Gregg Rabideau",
-    "Nicolas Rouquette",
-    "Tiago Vaquero"
+    "Gregg R. Rabideau",
+    "Nicolas F. Rouquette",
+    "Tiago Stegun Vaquero"
    ],
    "year": 2026,
    "venue": "AIAA Accelerating Space Commerce, Exploration, and New Discovery Conference (ASCEND)",
@@ -56,7 +75,7 @@
     "Zaki Hasnain",
     "Ashish Goel",
     "Katharine Patterson",
-    "Nicolas Rouquette",
+    "Nicolas F. Rouquette",
     "Caleb Wagner",
     "Tristan D. Hasseler",
     "Michel D. Ingham"
@@ -100,7 +119,7 @@
     "openalex",
     "orcid"
    ],
-   "citations": 35,
+   "citations": 38,
    "open_access_url": "https://arxiv.org/pdf/2303.17751",
    "dblp_key": "journals/tcps/IncerBGMPRYBCMSS25",
    "openalex_id": "W4404482918"
@@ -139,7 +158,7 @@
     "Pau Batlle",
     "Xianjin Yang",
     "Ricardo Baptista",
-    "Nicolas Rouquette",
+    "Nicolas F. Rouquette",
     "Houman Owhadi"
    ],
    "year": 2024,
@@ -150,7 +169,7 @@
    "sources": [
     "openalex"
    ],
-   "citations": 15,
+   "citations": 18,
    "open_access_url": "https://doi.org/10.1073/pnas.2403449121",
    "openalex_id": "W4401213976"
   },
@@ -165,8 +184,8 @@
     "Robert L. Bocchino",
     "Aaron Gaut",
     "Lini Mestar",
-    "Gregg Rabideau",
-    "Nicolas Rouquette"
+    "Gregg R. Rabideau",
+    "Nicolas F. Rouquette"
    ],
    "year": 2024,
    "venue": "AIAA AVIATION Forum",
@@ -196,7 +215,7 @@
     "dblp",
     "openalex"
    ],
-   "citations": 2,
+   "citations": 3,
    "open_access_url": "https://arxiv.org/pdf/2409.02218",
    "dblp_key": "journals/corr/abs-2409-02218",
    "openalex_id": "W4403159949"
@@ -206,7 +225,7 @@
    "authors": [
     "Saptarshi Bandyopadhyay",
     "Aaron Gaut",
-    "Nicolas Rouquette",
+    "Nicolas F. Rouquette",
     "Abhinandan Jain",
     "Rashied Amini",
     "Zaki Hasnain",
@@ -249,7 +268,7 @@
     "dblp",
     "openalex"
    ],
-   "citations": 39,
+   "citations": 40,
    "open_access_url": null,
    "dblp_key": "conf/models/ElaasarRWOHH23",
    "openalex_id": "W4390117289"
@@ -278,7 +297,7 @@
   {
    "title": "Early Design Exploration of Space System Scenarios Using Assume-Guarantee Contracts",
    "authors": [
-    "Nicolas Rouquette",
+    "Nicolas F. Rouquette",
     "Inigo Incer",
     "Alessandro Pinto"
    ],
@@ -298,7 +317,7 @@
    "title": "Autonomica: Ontological Modeling and Analysis of Autonomous Behavior",
    "authors": [
     "Maged Elaasar",
-    "Nicolas Rouquette",
+    "Nicolas F. Rouquette",
     "Klaus Havelund",
     "Martin S. Feather",
     "Saptarshi Bandyopadhyay",
@@ -366,7 +385,7 @@
     "So Young Kim-Castet",
     "Alejandro Jiménez",
     "Maged Elaasar",
-    "Nicolas Rouquette",
+    "Nicolas F. Rouquette",
     "Steven Jenkins"
    ],
    "year": 2020,
@@ -402,7 +421,7 @@
   {
    "title": "Operationalizing Engineering Models Of Steady-State Equations Into Efficient Simulation Programs",
    "authors": [
-    "Nicolas Rouquette"
+    "Nicolas F. Rouquette"
    ],
    "year": 2017,
    "venue": "University of Southern California Digital Library",
@@ -481,7 +500,7 @@
     "dblp",
     "openalex"
    ],
-   "citations": 8,
+   "citations": 9,
    "open_access_url": "https://www.sciencedirect.com/science/article/pii/S1877050913000148/pdf",
    "dblp_key": "journals/procedia/HerzigRFJ13",
    "openalex_id": "W2079493878"
@@ -554,7 +573,7 @@
     "ntrs",
     "openalex"
    ],
-   "citations": 64,
+   "citations": 67,
    "open_access_url": null,
    "openalex_id": "W2073934093"
   },
@@ -588,7 +607,7 @@
    "title": "Semantically-Rigorous Systems Engineering Modeling Using Sysml and OWL",
    "authors": [
     "J. Steven Jenkins",
-    "Nicolas Rouquette"
+    "Nicolas F. Rouquette"
    ],
    "year": 2012,
    "venue": "NASA Technical Reports Server (NASA)",
@@ -607,7 +626,7 @@
    "title": "Semantically-Rigorous Systems Engineering Using SysML and OWL",
    "authors": [
     "Steven Jenkins",
-    "Nicolas Rouquette"
+    "Nicolas F. Rouquette"
    ],
    "year": 2012,
    "venue": "NASA Technical Reports Server (NASA)",
@@ -626,7 +645,7 @@
    "title": "Progress on Integrating OWL and SysML",
    "authors": [
     "Steven Jenkins",
-    "Nicolas Rouquette"
+    "Nicolas F. Rouquette"
    ],
    "year": 2012,
    "venue": "NASA Technical Reports Server (NASA)",
@@ -645,7 +664,7 @@
    "title": "SysML-Modelica: A Redefinition & Modification Use Case",
    "authors": [
     "Alek Kerzhner",
-    "Nicolas Rouquette"
+    "Nicolas F. Rouquette"
    ],
    "year": 2012,
    "venue": "NASA Technical Reports Server (NASA)",
@@ -664,7 +683,7 @@
    "title": "SysML-Modelica: JPL Implementation Overview and Specification-Related Issues",
    "authors": [
     "Alek Kerzhner",
-    "Nicolas Rouquette"
+    "Nicolas F. Rouquette"
    ],
    "year": 2012,
    "venue": "NASA Technical Reports Server (NASA)",
@@ -682,7 +701,7 @@
   {
    "title": "Conceptual Model of Quantities, Units, Dimensions, and Values",
    "authors": [
-    "Nicolas Rouquette",
+    "Nicolas F. Rouquette",
     "Hans-Peter DeKoenig",
     "Roger M. Burkhart",
     "Huáscar Espinoza"
@@ -703,7 +722,7 @@
   {
    "title": "IMCE MOF2/OWL2 Integration",
    "authors": [
-    "Nicolas Rouquette"
+    "Nicolas F. Rouquette"
    ],
    "year": 2011,
    "venue": "NASA Technical Reports Server (NASA)",
@@ -727,7 +746,7 @@
     "Hans‐Peter de Koning",
     "Sanford A. Friedenthal",
     "Peter Fritzson",
-    "Nicolas Rouquette",
+    "Nicolas F. Rouquette",
     "Wladimir Schamai"
    ],
    "year": 2010,
@@ -738,7 +757,7 @@
    "sources": [
     "openalex"
    ],
-   "citations": 130,
+   "citations": 131,
    "open_access_url": "http://urn.kb.se/resolve?urn=urn:nbn:se:liu:diva-110236",
    "openalex_id": "W2065457963"
   },
@@ -758,7 +777,7 @@
     "dblp",
     "openalex"
    ],
-   "citations": 50,
+   "citations": 51,
    "open_access_url": null,
    "dblp_key": "conf/models/2010-1",
    "openalex_id": "W2612017095"
@@ -779,7 +798,7 @@
     "dblp",
     "openalex"
    ],
-   "citations": 11,
+   "citations": 12,
    "open_access_url": null,
    "dblp_key": "conf/models/2010-2",
    "openalex_id": "W1666808443"
@@ -809,7 +828,7 @@
   {
    "title": "OWL2 and SysML",
    "authors": [
-    "Nicolas Rouquette",
+    "Nicolas F. Rouquette",
     "Steven Jenkins"
    ],
    "year": 2010,
@@ -829,7 +848,7 @@
    "title": "Proceedings of the 13th international conference on Model driven engineering languages and systems: Part I",
    "authors": [
     "Dorina Corina Petriu",
-    "Nicolas Rouquette",
+    "Nicolas F. Rouquette",
     "Øystein Haugen"
    ],
    "year": 2010,
@@ -933,7 +952,7 @@
   {
    "title": "OWL for space mission systems development at JPL with semantic architecture styles",
    "authors": [
-    "Nicolas Rouquette",
+    "Nicolas F. Rouquette",
     "Gary M. Wasserman",
     "Vanessa Carson"
    ],
@@ -953,7 +972,7 @@
   {
    "title": "Semantic web service ontology standards",
    "authors": [
-    "Nicolas Rouquette"
+    "Nicolas F. Rouquette"
    ],
    "year": 2005,
    "venue": "NASA Technical Reports Server (NASA)",
@@ -1037,7 +1056,7 @@
     "Gustavo Perez",
     "Kirk Reinholtz",
     "Roshanak Roshandel",
-    "Nicolas Rouquette"
+    "Nicolas F. Rouquette"
    ],
    "year": 2003,
    "venue": null,
@@ -1071,7 +1090,7 @@
   {
    "title": "Model-based code generation: past, present and future",
    "authors": [
-    "Nicolas Rouquette",
+    "Nicolas F. Rouquette",
     "Gregory A. Horvath"
    ],
    "year": 2003,
@@ -1217,7 +1236,7 @@
     "dblp",
     "openalex"
    ],
-   "citations": 48,
+   "citations": 49,
    "open_access_url": null,
    "dblp_key": "conf/ecai/RajanBDGKKMMNRSTT00",
    "openalex_id": "W202104474"
@@ -1233,7 +1252,7 @@
     "William Millar",
     "Nicola Muscettola",
     "P. Pandurang Nayak",
-    "Nicolas Rouquette",
+    "Nicolas F. Rouquette",
     "Kanna Rajan",
     "Peter Norvig"
    ],
@@ -1253,7 +1272,7 @@
   {
    "title": "A Flexible Statechart-to-Model-Checker Translator",
    "authors": [
-    "Nicolas Rouquette",
+    "Nicolas F. Rouquette",
     "J. Dunphy",
     "Martin S. Feather"
    ],
@@ -1300,7 +1319,7 @@
   {
    "title": "The 13th Technology of Deep Space One - Abstract",
    "authors": [
-    "Nicolas Rouquette",
+    "Nicolas F. Rouquette",
     "Peter Glück"
    ],
    "year": 2000,
@@ -1342,7 +1361,7 @@
    "openalex_id": "W1984500388"
   },
   {
-   "title": "The 13/sup th/ technology of Deep Space One",
+   "title": "The 13th technology of Deep Space One",
    "authors": [
     "N. Rouquette",
     "Tim Neilson",
@@ -1364,7 +1383,7 @@
    "title": "Abstract for 1999 Rational Software User Conference",
    "authors": [
     "J. Dunphy",
-    "Nicolas Rouquette",
+    "Nicolas F. Rouquette",
     "Martin S. Feather",
     "Yu-Wen Tung"
    ],
@@ -1443,7 +1462,7 @@
   {
    "title": "Hierarchical Feedback Decomposition of Steady-State Equation Models",
    "authors": [
-    "Nicolas Rouquette"
+    "Nicolas F. Rouquette"
    ],
    "year": 1995,
    "venue": "NASA Technical Reports Server (NASA)",
@@ -1501,7 +1520,7 @@
    "authors": [
     "Richard J. Doyle",
     "Leonard Charest",
-    "Nicolas Rouquette",
+    "Nicolas F. Rouquette",
     "Jay Wyatt",
     "Charles C. Robertson"
    ],
@@ -1521,8 +1540,8 @@
   {
    "title": "Extending model-based diagnosis for analog thermodynamical devices",
    "authors": [
-    "Nicolas Rouquette",
-    "Steve Chien",
+    "Nicolas F. Rouquette",
+    "Steve A. Chien",
     "Charles C. Robertson"
    ],
    "year": 1993,
@@ -1541,8 +1560,8 @@
   {
    "title": "Event-driven simulation in SELMON: An overview of EDSE",
    "authors": [
-    "Nicolas Rouquette",
-    "Steve Chien",
+    "Nicolas F. Rouquette",
+    "Steve A. Chien",
     "Leonard Charest"
    ],
    "year": 1992,
@@ -1561,9 +1580,9 @@
   {
    "title": "Sensor placement for diagnosability in space-borne systems - A model-based reasoning approach",
    "authors": [
-    "Steve Chien",
+    "Steve A. Chien",
     "Richard J. Doyle",
-    "Nicolas Rouquette"
+    "Nicolas F. Rouquette"
    ],
    "year": 1992,
    "venue": "AIAA Aerospace Sciences Meeting and Exhibit",
