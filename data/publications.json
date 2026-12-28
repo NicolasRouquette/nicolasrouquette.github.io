@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21",
- "count": 73,
+ "generated": "2026-12-28",
+ "count": 74,
  "publications": [
   {
    "title": "An Engineering Life-Cycle Assurance Process for Autonomous Space Systems",
@@ -119,7 +119,7 @@
     "openalex",
     "orcid"
    ],
-   "citations": 38,
+   "citations": 39,
    "open_access_url": "https://arxiv.org/pdf/2303.17751",
    "dblp_key": "journals/tcps/IncerBGMPRYBCMSS25",
    "openalex_id": "W4404482918"
@@ -410,7 +410,7 @@
    "year": 2019,
    "venue": "NASA Technical Reports Server",
    "type": "techreport",
-   "doi": null,
+   "doi": "http://hdl.handle.net/2014/51493",
    "url": "https://ntrs.nasa.gov/citations/20210012468",
    "sources": [
     "ntrs"
@@ -612,13 +612,13 @@
    "year": 2012,
    "venue": "NASA Technical Reports Server (NASA)",
    "type": "inproceedings",
-   "doi": null,
+   "doi": "http://hdl.handle.net/2014/43338",
    "url": "https://ntrs.nasa.gov/search.jsp?R=20150005663",
    "sources": [
     "ntrs",
     "openalex"
    ],
-   "citations": 17,
+   "citations": 16,
    "open_access_url": null,
    "openalex_id": "W1482579604"
   },
@@ -631,7 +631,7 @@
    "year": 2012,
    "venue": "NASA Technical Reports Server (NASA)",
    "type": "techreport",
-   "doi": null,
+   "doi": "http://hdl.handle.net/2014/43343",
    "url": "https://ntrs.nasa.gov/search.jsp?R=20150005668",
    "sources": [
     "ntrs",
@@ -650,7 +650,7 @@
    "year": 2012,
    "venue": "NASA Technical Reports Server (NASA)",
    "type": "techreport",
-   "doi": null,
+   "doi": "http://hdl.handle.net/2014/42860",
    "url": "https://ntrs.nasa.gov/search.jsp?R=20140002119",
    "sources": [
     "ntrs",
@@ -669,7 +669,7 @@
    "year": 2012,
    "venue": "NASA Technical Reports Server (NASA)",
    "type": "techreport",
-   "doi": null,
+   "doi": "http://hdl.handle.net/2014/43102",
    "url": "https://ntrs.nasa.gov/search.jsp?R=20150004704",
    "sources": [
     "ntrs",
@@ -688,7 +688,7 @@
    "year": 2012,
    "venue": "NASA Technical Reports Server (NASA)",
    "type": "techreport",
-   "doi": null,
+   "doi": "http://hdl.handle.net/2014/43104",
    "url": "https://ntrs.nasa.gov/search.jsp?R=20150004706",
    "sources": [
     "ntrs",
@@ -727,7 +727,7 @@
    "year": 2011,
    "venue": "NASA Technical Reports Server (NASA)",
    "type": "techreport",
-   "doi": null,
+   "doi": "http://hdl.handle.net/2014/43394",
    "url": "https://ntrs.nasa.gov/search.jsp?R=20150005723",
    "sources": [
     "ntrs",
@@ -757,7 +757,7 @@
    "sources": [
     "openalex"
    ],
-   "citations": 131,
+   "citations": 130,
    "open_access_url": "http://urn.kb.se/resolve?urn=urn:nbn:se:liu:diva-110236",
    "openalex_id": "W2065457963"
   },
@@ -843,6 +843,23 @@
    "citations": null,
    "open_access_url": null,
    "openalex_id": "W1638819419"
+  },
+  {
+   "title": "OWL₂ and SysML",
+   "authors": [
+    "Rouquette, Nicolas",
+    "Jenkins, Steven"
+   ],
+   "year": 2010,
+   "venue": "NOT AVAILABLE",
+   "type": "techreport",
+   "doi": "http://hdl.handle.net/2014/45161",
+   "url": "https://ntrs.nasa.gov/citations/13872000321015",
+   "sources": [
+    "ntrs"
+   ],
+   "citations": null,
+   "open_access_url": null
   },
   {
    "title": "Proceedings of the 13th international conference on Model driven engineering languages and systems: Part I",
@@ -977,7 +994,7 @@
    "year": 2005,
    "venue": "NASA Technical Reports Server (NASA)",
    "type": "inproceedings",
-   "doi": null,
+   "doi": "http://hdl.handle.net/2014/39391",
    "url": "https://ntrs.nasa.gov/search.jsp?R=20060044209",
    "sources": [
     "ntrs",
@@ -1125,37 +1142,6 @@
    "open_access_url": null,
    "dblp_key": "conf/uml/Rouquette03",
    "openalex_id": "W1577621778"
-  },
-  {
-   "title": "Design of the Remote Agent experiment for spacecraft autonomy",
-   "authors": [
-    "Douglas E. Bernard",
-    "Gregory A. Dorais",
-    "Charles Fry",
-    "Edward B. Gamble",
-    "Bob Kanefsky",
-    "James Kurien",
-    "William Millar",
-    "Nicola Muscettola",
-    "P. Pandurang Nayak",
-    "Barney Pell",
-    "Kanna Rajan",
-    "N. Rouquette",
-    "Benjamin Smith",
-    "Brian C. Williams"
-   ],
-   "year": 2002,
-   "venue": "IEEE Aerospace Conference (AERO)",
-   "type": "inproceedings",
-   "doi": "10.1109/aero.1998.687914",
-   "url": "https://doi.org/10.1109/aero.1998.687914",
-   "sources": [
-    "ntrs",
-    "openalex"
-   ],
-   "citations": 132,
-   "open_access_url": null,
-   "openalex_id": "W2133558947"
   },
   {
    "title": "Event-based systems and software architecture: out of the shadows and into the mainstream",
@@ -1399,6 +1385,37 @@
    "citations": null,
    "open_access_url": null,
    "openalex_id": "W65907532"
+  },
+  {
+   "title": "Design of the Remote Agent experiment for spacecraft autonomy",
+   "authors": [
+    "Douglas E. Bernard",
+    "Gregory A. Dorais",
+    "Charles Fry",
+    "Edward B. Gamble",
+    "Bob Kanefsky",
+    "James Kurien",
+    "William Millar",
+    "Nicola Muscettola",
+    "P. Pandurang Nayak",
+    "Barney Pell",
+    "Kanna Rajan",
+    "N. Rouquette",
+    "Benjamin Smith",
+    "Brian C. Williams"
+   ],
+   "year": 1998,
+   "venue": "IEEE Aerospace Conference (AERO)",
+   "type": "inproceedings",
+   "doi": "10.1109/aero.1998.687914",
+   "url": "https://doi.org/10.1109/aero.1998.687914",
+   "sources": [
+    "ntrs",
+    "openalex"
+   ],
+   "citations": 133,
+   "open_access_url": null,
+   "openalex_id": "W2133558947"
   },
   {
    "title": "\"Pushbutton\" Analysis Via Integration Of Industrial Tools With Formal Validation",
